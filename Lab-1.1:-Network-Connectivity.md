@@ -1,4 +1,5 @@
 ## Command Prompt
+
 Command Prompt can be opened by going into the Windows search bar and typing "cmd" or "command prompt". You can also open Command Prompt by typing the Windows Key + R and then typing in "cmd" and Enter. 
 ---
 This lab used Command Prompt to study various network connectivities and find various information regarding IP Addresses and servers.
