@@ -1,7 +1,4 @@
 This lab used Command Prompt to study various network connectivities and find various information regarding IP Addresses and servers.
----
-Command Prompt can be opened by going into the Windows search bar and typing "cmd" or "command prompt". You can also open Command Prompt by typing the Windows Key + R and then typing in "cmd" and Enter. 
-
 
 # Commands
 * **ipconfig**: 
@@ -12,6 +9,9 @@ Command Prompt can be opened by going into the Windows search bar and typing "cm
 > Tracks the pathway that was taken to get from source to destination. It reports the IP addresses of the routers it pings on the way. 
 * **nslookup**: 
 > Asks the Domain Name System (DNS) in order to get the domain name, IP address, or other DNS records. 
+---
+
+Command Prompt can be opened by going into the Windows search bar and typing "cmd" or "command prompt". You can also open Command Prompt by typing the Windows Key + R and then typing in "cmd" and Enter. 
 
 
 
