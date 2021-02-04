@@ -1,4 +1,4 @@
-# Alayna's Technology Log
+# Alayna Cash's Technology Log
 ## Course Journal
 * [[SYS140-02]]
 * [[NET150]]
