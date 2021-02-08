@@ -1,0 +1,6 @@
+This lab required us to do many different tasks within the xubuntu terminal. At first, I had to change the password by typing in passwd, put in the old password, and then give it a new one to log in with. I then was able to add a new user by going to user and groups, add a new user, and before closing out of the tab I was able to change the user type to make it an administrator. I then logged out and after logging back in as myself, I went back into the terminal and used the whoami command in order to ensure that I was using the right user. If I wanted to become root I would type in sudo -i, type in the password for the user, and then I would become root as shown by the second article. After changing passwords and adding a new user we needed to install net-tools. To do such, I typed 'sudo apt install net-tools -y'. This allowed me to then be able to use the arp -a command as shown in the third article. After pinging other systems, arp -a accumulates these pings into one table which tells you which were incomplete and those of which were complete. To get Network information ip addr is a great command to use (refer to the first article). You are able to get the ip address as well as the MAC/physical address on the ens160. 
+
+## Articles
+* [[ip addr command]]
+* [[whoami, sudo, ip addr commands]]
+* [[ping, arp -a commands]]
