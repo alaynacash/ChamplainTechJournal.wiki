@@ -1,0 +1,3 @@
+In this lab, we installed Wireshark into Xubuntu. After doing such we added our user into an existing group in Linux by typing in the command sudo usermod -aG Wireshark *my user*. Then had to log out and log back into the Xubuntu in order for our actual interface to appear in the app. We then pinged our default gateway IP address through Wireshark to log information such as source and destination MAC addresses. We then pinged other LAN IP addresses for the first time using Wireshark and logged the ARP requests and responses from the new destination (screenshot below). 
+
+![image](https://user-images.githubusercontent.com/71041798/107585340-0c5f3a80-6bcc-11eb-8842-bcfd1c1b09a4.png)
