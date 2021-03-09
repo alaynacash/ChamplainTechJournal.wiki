@@ -16,6 +16,8 @@ version 2
 copy running-config startup-config    or    copy run start
 > saves the config changes that we made since it doesn't save on its own. Without doing this command, RIP wouldn't still be in v2 if we had rebooted the router.
 
+## Resources
+
 Lab instructions:
 https://docs.google.com/document/d/1ujdHVMvpIdLe_FTdau1Lc8G_LmVy1cXoiCrnTmnWcpw/edit?usp=sharing
 
