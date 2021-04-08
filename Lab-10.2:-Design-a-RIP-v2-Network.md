@@ -1,0 +1,7 @@
+## Reflection
+This lab went smoothly for the most part. It was all smooth sailing until I had to ping across routers. I knew I had the right Serial inputs (IP address and Subnet Mask) yet somehow it wasn't working. I had to take a break from the lab and then it hit me about 30 minutes later that we were doing a RIP v2 lab and I hadn't even touched RIP let alone change it to version 2 and add the networks. After that, the only other error I came across was when having to ping FinanceWest1 to SalesEast1. Somehow (it must have been a glitch) I was able to ping everything on the East side from FinanceWest1 except for SalesEast1. Again, I took a break and when I came back FinanceWest1 wasn't able to ping anything on the East side. I should have checked this sooner but when I went into the IP configuration of FinanceWest1 it was a simple error with the gateway address ending in .0 when it should have been .1. As per usual, if I was just a little more careful when inputting the IP addresses, it would have gone much smoother. 
+
+## Resources
+Instructions: https://docs.google.com/document/d/1Aut4lIN0Rj1Znave0JcCE1GOKtYAkDcfdH-l3bUDG7A/edit?usp=sharing
+
+Turn-in: https://docs.google.com/document/d/15p8J6F9GlsX5XzwsYlVWun41Tr2g4TkSRrqxjQJ23T4/edit?usp=sharing
