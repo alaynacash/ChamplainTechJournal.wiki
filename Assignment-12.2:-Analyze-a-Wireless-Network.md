@@ -1,0 +1,2 @@
+Some helpful things I learned while completing this assignment were: 1. if needing to find information on the network/Wi-Fi I am using, you can either go into settings, network and internet, properties and scroll down to where it lists off almost all of the properties of the Wi-Fi. However, this doesn't give you information such as the DHCP server name or the MAC address, 2. the vendor of our Champlain Network is Intel Corporate, and 3. there are many different ways you can determine the SSID of the network in use and the previous networks that have been connected.   
+
