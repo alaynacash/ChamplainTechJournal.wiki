@@ -2,7 +2,7 @@ Helpful Notes:
 filtered netstat -tupan
 > netstat -tupan | grep _first two octets of desired IP_
 
-In the netstat next to the Ip there is a colon and 5 digits. These five digits are the port number that we will then use in Wireshark as a filter. In the filter tab put 
+In the netstat, next to the IP, there is a colon and 5 digits. These five digits are the port number that we will then use in Wireshark as a filter. In the filter tab put 
 > tcp.srcport==_portnumber_
 
 To follow the tcp stream in Wireshark right click on a line go to follow, tcp stream, and you will see the give and take between client and server. 
