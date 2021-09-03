@@ -3,7 +3,9 @@
 
 * to edit settings of a VM right click on the title (for example: fw01 on the left-hand side)
 * to assign IP addresses on the firewall select 2 and follow the steps
-
+* in order to change the hostname open file explorer, right click 'this pc', click 'properties', 'click change settings', click 'change' next to 'rename this computer'
+* to get to the Internet Protocol Version Properties to change the IP addresses
+> * open network and internet settings, click change adapter options, right click ethernet, properties, double click internet protocol version 4
 * how to tracert with specific hops to specific web
 > * tracert -h 3 champlain.edu
 > > 3 hops to champlain.edu
