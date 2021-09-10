@@ -15,6 +15,7 @@ Phase 1:
 * By using Server Manager we were able to change the IP addresses and DNS address of the Ethernet adapter, change the time and computer name, install the ADDS role under Manage at the top bar, & promote the server to a domain controller
 
 Phase 2:
-
+* When signing into our Domain Administrator account we added a DNS record, used DNS Manager to add a new Forward Lookup Zone, a Reverse DNS, & create named domain users, 
 
 Phase 3:
+* We joined the wks01 to the new domain.
