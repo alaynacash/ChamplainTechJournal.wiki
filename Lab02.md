@@ -1,0 +1,19 @@
+## Helpful Links
+
+[Lab Instructions](https://docs.google.com/document/d/1p_SAaRlDF_noFukhFArUedUR1bblM1nifSaRPDSG1tY/edit?usp=sharing)
+[Lab Submission](https://docs.google.com/document/d/1aAalemCxF3ro1Di6Y3LQTnOrSlVPkIslpgbKs4Nnn5c/edit?usp=sharing)
+
+## Notes from today
+and DNS, and a number related tech/terms.
+* Active Directories are used to administer user and computer accounts, groups, contacts, and other objects that are stored in the AD. You are able to create, delete, move, organize, modify, and set permissions of these objects from the Active Directory. However, you can't have an active directory service without having a DNS. If the system doesn't already have a DNS and you setup an AD, Microsoft will install DNS during the AD setup Wizard. 
+* DNS is the domain name server which is constructed of zones and records. The most common record is the A (address record) which is a part of the forward lookup zone meaning that it takes a name and turns it to an IP address. Another common record is the PTR (pointer record) which is a part of the reverse lookup zone meaning that is takes the IP address into a name. 
+
+## Reflection on Lab
+
+Phase 1: setup Server 2019
+
+
+Phase 2: DNS
+
+
+Phase 3:
