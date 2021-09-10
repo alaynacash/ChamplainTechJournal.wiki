@@ -1,6 +1,7 @@
 ## Helpful Links
 
 [Lab Instructions](https://docs.google.com/document/d/1p_SAaRlDF_noFukhFArUedUR1bblM1nifSaRPDSG1tY/edit?usp=sharing)
+
 [Lab Submission](https://docs.google.com/document/d/1aAalemCxF3ro1Di6Y3LQTnOrSlVPkIslpgbKs4Nnn5c/edit?usp=sharing)
 
 ## Notes from today
