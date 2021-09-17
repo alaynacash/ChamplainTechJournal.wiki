@@ -4,7 +4,7 @@
 
 [Lab Submission](https://docs.google.com/document/d/1VLCYlJMvqoT9wZsXLjllMFbwH0ew8DAd8VoktHitle4/edit?usp=sharing)
 
-[Lecture](file:///C:/Users/alayna.cash/Downloads/Linux.pdf)
+[Lecture](https://docs.google.com/presentation/d/1tbjtxB8XNflB8mrTzDlgg39XqB0BD57dqJx0N32dLtY/edit?usp=sharing)
 
 ## Notes from today
 * Open Source technology is important because it can be a major source of innovation, community approach, good approach to developing emerging standards, and enterprise customers are asking for it. 
@@ -28,7 +28,34 @@
 >> * KDE
 
 ## Useful Commands
+nmtui
+> to open up NetworkManager TUI 
 
+ping -n 1 dhcp01-alayna (used in ad01)
+> ping the dchp server with a limited number of pings (1 in this case)
+
+hostname
+
+ssh alayna@dhcp01-alayna (used in dhcp01)
+> uses SSH (secure shell) to manage linux systems remotely  
+
+man hier
+> shows the manual page and what each directory in the file hierarchy is used for
+
+~ 
+> shortcut to go to the home directory 
+
+groups
+> shows the groups the user is assigned to. in dhcp the wheel group is analogous to the Admin group in Windows
+
+sudo -i
+> to become root for an extended time
+
+exit
+> used to exit the root shell from the previous command 
+
+history | head -n 10
+> shows the first 10 commands that are recorded in the history file
 
 ## Reflection of Lab
 
