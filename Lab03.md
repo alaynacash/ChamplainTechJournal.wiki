@@ -57,6 +57,14 @@ exit
 history | head -n 10
 > shows the first 10 commands that are recorded in the history file
 
+cat .bash_history
+> shows the bash history
+
+echo "" > .bash_history
+> is a way to clear the bash history by replacing everything inside with a an empty statement
+
 ## Reflection of Lab
+
+
 
 
