@@ -1,7 +1,10 @@
 ## Helpful Links
 
 [Lab Instructions](https://docs.google.com/document/d/125Ow1J6dk_h_MnZB4vrpCgLh4LokoBaU-RCKISzvHsY/edit?usp=sharing)
+
 [Lab Submission](https://docs.google.com/document/d/1VLCYlJMvqoT9wZsXLjllMFbwH0ew8DAd8VoktHitle4/edit?usp=sharing)
+
+[Lecture](file:///C:/Users/alayna.cash/Downloads/Linux.pdf)
 
 ## Notes from today
 * Open Source technology is important because it can be a major source of innovation, community approach, good approach to developing emerging standards, and enterprise customers are asking for it. 
