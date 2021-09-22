@@ -73,6 +73,10 @@ mount
 mv
 > instead of cp (copying a file) there are times when you just want to move it. 
 
+## Recap
+
+We started off networking the dhcp01 environment through CentOS by setting its addresses, changing its hostname, and adding a privileged user. We then did a networking test to see if we were able to ping systems inside of the 10.0.5.0/24 and outside of the WAN network. Next, we added A and PTR records for dhcp01 to the DNS configuration on ad01 using Lab02 as a reference. Using wks01 we successfully pinged dhcp01's hostname. To test the remote access from ad01 we had to have a successful ssh session from wks01 (from dhcp01 we pinged ssh AlaynaCash@dhcp01-alayna). We then learned different ways to view history such as cat .bash_history (if unable to view the history it was helpful to logout of ssh and log back in).
+
 
 
 
