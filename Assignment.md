@@ -1,0 +1,1 @@
+After setting a static IP address on CentOS in Linux during Lab03 this is how it is done. 
