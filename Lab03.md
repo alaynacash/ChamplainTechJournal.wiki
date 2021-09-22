@@ -63,7 +63,15 @@ cat .bash_history
 echo "" > .bash_history
 > is a way to clear the bash history by replacing everything inside with a an empty statement
 
-## Reflection of Lab
+# Three helpful Linux commands not used in the lab 
+rmdir
+> the complete opposite of mkdir. rmdir allows you to delete a specific folder
+
+mount
+> used to mount a new partition or a directory
+
+mv
+> instead of cp (copying a file) there are times when you just want to move it. 
 
 
 
