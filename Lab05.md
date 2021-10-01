@@ -13,7 +13,7 @@
 > * Class: dalmation, brown eyes (these are what define the attributes)
 * Object orienting
 
-**OU**
+**OU: Organizational Unit**
 * Secure IDS
 * Default SIDS
 > * Admin = 500
@@ -25,6 +25,9 @@
 
 
 ## Useful notes/commands from the lab
+* To get to the Group Policy Management Editor - right click on the Group Policy and go to Edit. This is used when removing the recycle bin icon from the desktop of the sys255-desktop. Don't forget to click apply and THEN ok.
 
+* To disable the last login (great for security purposes) create a new GPO within the Computers file in Group Policy Management, name accordingly, and then right click:edit to get into the Management Editor; go to windows settings, security settings, local policies, security options, Interactive logon:Dont display last signed-in properties, enable. 
 
 ## Preparation plan for assessment
+I will be going through my GitHub to better organize it as well as refresh my memory as to how to do some of the tasks. I would like to add screenshots from my lab submissions & go back into vcenter to practice some of the things we did earlier on in the semester (especially since my memory is comparable to a squirrel's). I will also try to get all the tears out of my system so my eyes can't tear up from frustration so I don't lose time.  
