@@ -23,6 +23,7 @@ Used when scanning for a specific port. Can do a range using a hyphen, a list of
 Remote OS detection using TCP/IP stack fingerprinting
 
 **Examples**
+
 ```sudo nmap 10.0.17.141 -p 1-6000```
 
 ```sudo nmap 10.0.17.141 -p 139,445,3389```
