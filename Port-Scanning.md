@@ -1,0 +1,4 @@
+[Lab Submission](https://docs.google.com/document/d/17mEnDJs_lPGxTNWFqYKQ9UHe8e5aw0-plvvPSO0mi_I/edit?usp=sharing)
+
+## Multi host and multi port
+Using [sweep.txt](https://github.com/alaynacash/ChamplainTechJournal/blob/94a3dd79a6e406b06d66dc0011134b5bb4b01aa0/sweep.txt) and [mytcpports.txt](https://github.com/alaynacash/ChamplainTechJournal/blob/94a3dd79a6e406b06d66dc0011134b5bb4b01aa0/mytcpports.txt) alongside the bash script of [portscanner.sh](https://github.com/alaynacash/ChamplainTechJournal/blob/94a3dd79a6e406b06d66dc0011134b5bb4b01aa0/portscanner.sh) I was able to accomplish a multi host and multi port scan. 
