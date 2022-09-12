@@ -7,10 +7,17 @@ Using [sweep.txt](https://github.com/alaynacash/ChamplainTechJournal/blob/94a3dd
 
 ## NMAP
 > -sV
+
 Attempts to determine the version of the service the port is running on
+
 > -A
+
 Enables OS detection, version detection, script scanning, as well as traceroute
+
 > -p
+
 Used when scanning for a specific port. Can do a range using a hyphen, a list of specific ports using commas, or just one
+
 > -O
+
 Remote OS detection using TCP/IP stack fingerprinting
