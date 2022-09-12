@@ -11,6 +11,8 @@ Introduction to the subjects and covering key terms and concepts such as:
 ### Lecture & Reading Notes
 > [Document](https://docs.google.com/document/d/1SZ2jlmN2ZFKSfIuI9Kukrd8D34vt46FjtUTq2-fDJBc/edit?usp=sharing)
 
+* Includes content on Passive reconnaissance and tool usage
+
 ### Assignments
 [1.1 - Rules of Engagement](https://docs.google.com/document/d/1zmmFxIJTz_US_q7UT4MH_3v4IFCHejeChOTLs-BB1sc/edit?usp=sharing)
 
