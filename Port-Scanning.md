@@ -29,3 +29,6 @@ Remote OS detection using TCP/IP stack fingerprinting
 ```sudo nmap 10.0.17.141 -p 139,445,3389```
 
 ```sudo nmap -sV -A -O 10.0.17.141 -p 3389```
+
+## Reflection
+I enjoyed discovering the different typed of information we are able to gather from a single command. I got confused about whether -A was able to enable all four aspects but it is clear now how to effectively use nmap and its switches. 
