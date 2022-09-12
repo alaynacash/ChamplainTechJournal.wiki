@@ -24,5 +24,7 @@ Remote OS detection using TCP/IP stack fingerprinting
 
 **Examples**
 ```sudo nmap 10.0.17.141 -p 1-6000```
+
 ```sudo nmap 10.0.17.141 -p 139,445,3389```
+
 ```sudo nmap -sV -A -O 10.0.17.141 -p 3389```
