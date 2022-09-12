@@ -1,6 +1,7 @@
 * [[Module 1]] - Passive Recon
 * [[Module 2]] - Active Recon
 > [[Host Discovery]]
+> [[Port Scanning]]
 * [[Module 3]] - DNS
 * [[Module 4]] - Manual Vulnerability Detection
 * [[Module 5]] - Password Guessing
