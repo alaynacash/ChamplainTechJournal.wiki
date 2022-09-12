@@ -10,3 +10,5 @@ Using active measures against our hosts to include Host Discovery and Port Scann
 ### Assignments
 [Activity 2.1 - Host Discovery](https://docs.google.com/document/d/1gvCPsKGSYQTlVI5Wt1PNw-g9f5NUF2UAkh1hmdDes1c/edit?usp=sharing)
 
+[Lab 2.1 - Port Scanning 1](https://docs.google.com/document/d/17mEnDJs_lPGxTNWFqYKQ9UHe8e5aw0-plvvPSO0mi_I/edit?usp=sharing)
+
