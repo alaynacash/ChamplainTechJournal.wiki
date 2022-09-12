@@ -3,6 +3,17 @@ Make sure commands are appropriately formatted as bash
 source code is included and referenced in the journal
 provide links to this content
 Reflection
+## Context
+Learning the LOFL (living off the land) technique as well as using tools to enumerate the hosts on our target network 10.0.5.0/24
+## Ping
+Bash one-liner to ping ips in the range of 10.0.5.2-10.0.5.50. This line sends 1 ping, has a set timeout, looks for unique text, pulls out the IPs, and appends the IPs to [sweep.txt](https://github.com/alaynacash/ChamplainTechJournal/blob/73373dc404f6983f16a492ffa3254f4aa9fc3e13/sweep.txt)
+```bash
+for IP in $(seq 2 50); do ping -c 1 -W 0.3 10.0.5.$ip | grep "64 bytes" | cut -d " " -f 4 | tr -d ":" | tee -a sweep.txt; done
+```
+## fping
+The following command has the same purpose as the previous ping but using fping. Output file: [sweep2.txt](https://github.com/alaynacash/ChamplainTechJournal/blob/73373dc404f6983f16a492ffa3254f4aa9fc3e13/sweep2.txt)
+```bash
+fping -g 10.0.5.2 10.0.5.50 | grep "is alive" | cut -d " " -f 1 | tee sweep2.txt
+```
 
-[sweep.txt](https://github.com/alaynacash/ChamplainTechJournal/blob/73373dc404f6983f16a492ffa3254f4aa9fc3e13/sweep.txt)
-Sweep.txt
+[sweep3.txt](https://github.com/alaynacash/ChamplainTechJournal/blob/73373dc404f6983f16a492ffa3254f4aa9fc3e13/sweep3.txt)
