@@ -4,6 +4,7 @@
 
 > [[Port Scanning]]
 * [[Module 3]] - DNS
+> [[DNS Enumeration]]
 * [[Module 4]] - Manual Vulnerability Detection
 * [[Module 5]] - Password Guessing
 * [[Module 6]] - Password Cracking
