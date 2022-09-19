@@ -26,3 +26,6 @@ Attempting a zone transfer
 
 Parsing [zt.txt](https://github.com/alaynacash/ChamplainTechJournal/blob/eafa2d7677ec7c5b259cb25fb1aa2fbe58e7e1b5/zt.txt) to give just hostname and the associated IP address
 >```cat zt.txt | grep -E '[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}' | awk {'print $1"."$5'} | grep -v ";"```
+
+## Reflection
+I had a hard time completing this lab from start to finish. I learned persistence over anything else. However, DNS-related I learned how much information we can gather as well as how to filter out unnecessary information to make it easier on the eyes and easier to comprehend. 
