@@ -6,6 +6,7 @@
 * [[Module 3]] - DNS
 > [[DNS Enumeration]]
 * [[Module 4]] - Manual Vulnerability Detection
+> [[Exploiting Cupcake]]
 * [[Module 5]] - Password Guessing
 * [[Module 6]] - Password Cracking
 * [[Module 7]] - Exploiting Pippin - File Upload Vulnerabilities, WebShells, & Database
