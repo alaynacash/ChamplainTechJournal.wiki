@@ -1,4 +1,4 @@
-## Prepare
+## Prepare Tasks, Responsibilities, and Supporting Roles
 The purpose is to carry out essential activities at the organization, mission and business process, and information system levels of the organization to help prepare the organization to manage its security and privacy risks. 
 
 ## Tasks
