@@ -1,4 +1,3 @@
-## Types of Bias
 Two main categories of biases are motivational and cognitive biases. **Motivational** is a type of filter that we have that changed what we say and do from what we believe. Decisions are always affected by what motivates someone. **Cognitive** is an unconscious factor that will distort beliefs.
 
 ### Types of Bias
