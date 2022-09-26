@@ -1,5 +1,5 @@
 ## Monitoring Tasks, Responsibilities, and Supporting Roles
-asd
+The purpose is to maintain an ongoing situational awareness about the security and privacy posture of the information system and the organization in support of risk management decisions.
 
 ### Tasks
 1. **System and Environment Changes** - Monitor the information system and its environment of operation for changes that impact the security and privacy posture of the system
