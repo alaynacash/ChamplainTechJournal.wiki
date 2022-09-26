@@ -1,2 +1,2 @@
-* [[Typed of Bias]]
+* [[Types of Bias]]
 * [[Risk Management Framework]]
