@@ -9,6 +9,8 @@
 > [[Exploiting Cupcake]]
 * [[Module 5]] - Password Guessing
 > [[Password Guessing and Cracking]] 
+
+> [[Single User Mode Debian Hack]]
 * [[Module 6]] - Password Cracking
 * [[Module 7]] - Exploiting Pippin - File Upload Vulnerabilities, WebShells, & Database
 * [[Floating Module]] - Home Pentesting Lab
