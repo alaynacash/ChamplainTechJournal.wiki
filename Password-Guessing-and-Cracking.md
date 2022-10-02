@@ -60,5 +60,3 @@ Password file
 method
 
 ### Issues and Resolutions
-
-## Reflection
