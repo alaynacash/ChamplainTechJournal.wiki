@@ -27,11 +27,26 @@ permutate all the words
 uppercase the word
 ```-a```
 create an acronym based on all the words entered in order and add to the wordlist
- 
+
+### Dirb
+Is a web content scanner that looks for hidden web objects. While using the following command within Lab 5.1 we were able to find a hidden /admin/ directory
+> ```dirb http://10.0.5.21 /usr/share/wordlists/dirb/common.txt -r``` 
+
+## Password Cracking
+### Hydra
+We have used hydra in order to bypass authentication within the protected directory on the target (http://10.0.5.21/admin). The command used was
+> ```hydra -l bilbo -P bilbo.mangled.txt 10.0.5.21 -s 80 -f http-get /admin/```
+
+```-l```
+the login name
+```-P```
+password file
+```-s```
+specified port
+```-f```
+exit when the login and password are found
+
+
 ### Issues and Resolutions
-
-
-### Hydra & Medusa
-
 
 ## Reflection
