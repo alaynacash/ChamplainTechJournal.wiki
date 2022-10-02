@@ -46,6 +46,18 @@ specified port
 ```-f```
 exit when the login and password are found
 
+## Medusa
+Is a login brute-forcer that was used to report a successful ssh password guess.
+> ```medusa -h 10.0.5.21 -u bilbo.baggins -P bilbo.mangled.txt -M ssh``` 
+
+```-h```
+Host
+```-u```
+username
+```-P```
+Password file
+```-M```
+method
 
 ### Issues and Resolutions
 
