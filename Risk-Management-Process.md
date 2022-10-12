@@ -22,7 +22,7 @@
 ### Other notes
 Rejecting a risk is possible but typically unacceptable. Denying that a risk exists is extremely detrimental. Risk Analysis should be conducted and lead to a decision on one of the other strategies should be made. 
 
-##Qualitative/Quantitative Risk Analysis
+## Qualitative/Quantitative Risk Analysis
 ### Qualitative Risk Analysis
 * Brainstorming
 * Delphi technique
