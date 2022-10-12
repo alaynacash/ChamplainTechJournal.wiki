@@ -67,6 +67,13 @@ Difference between total and residual is the controls gap
 Total Risk - Controls Gap = Residual Risk
 
 # Risk Management and Privacy
+## Analyzing Risk
+
+### Risk Identification
+
+### Risk Calculation
+
+### Risk Assessment
 
 
 # Summarize Risk Management Processes and Concepts
