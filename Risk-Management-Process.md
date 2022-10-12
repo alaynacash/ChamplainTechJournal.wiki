@@ -51,7 +51,7 @@ Very subjective and hard to be completely accurate. Not very common and if done 
 * Used to record and track. Identifying risks, evaluate the severity and prioritize those risks, prescribe responses to reduce or eliminate the risks, track the progress of risk mitigation. 
 * Helps the organization prioritize and visualize which risks are more concerning to the company
 
-## Ingerent Risk
+## Inherent Risk
 Initial risk/starting risk
 
 ## Residual Risk
