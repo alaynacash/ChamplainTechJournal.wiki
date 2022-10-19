@@ -12,6 +12,8 @@
 
 > [[Single User Mode Debian Hack]]
 * [[Module 6]] - Password Cracking
+> [[Password Cracking - Linux]]
+
 * [[Module 7]] - Exploiting Pippin - File Upload Vulnerabilities, WebShells, & Database
 * [[Floating Module]] - Home Pentesting Lab
 * [[Module 8]] - Reverse Shells
