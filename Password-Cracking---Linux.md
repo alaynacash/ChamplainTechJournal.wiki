@@ -47,3 +47,6 @@ represents a dictionary attack
 
 >```-o cracked.txt```
 is the output file for the cracked passwords
+
+### Reflection
+Within lab 6.1 (which can be found within the week 6 module page of the Eth.Hack wiki page) I struggled to understand the context and purpose of the python commands used to reverse engineer. I am still fuzzy on what exactly it does behind the scenes but I understand it enough to be able to replicate it in the future when needed. I have a positive outlook on the password generators and managers after further use during this lab. I have thoroughly enjoyed learning about the various kali tools suck as Medusa, Hashcat, and JrT while using /seclists and rockyou.txt. This whole experience has been very positive. 
