@@ -18,11 +18,12 @@ Will begin with an ID such as ```$1$```
 which indicates that the hash is MD5 or ```$6$```
 which will indicate a SHA 512 and ```$5$```
 being SHA 256
+To learn more about the syntax and what other IDs may indicate check out this [link](https://www.cyberciti.biz/faq/understanding-etcshadow-file/)
 
 After successfully escalating permissions you are able to dump the entries within the /etc/shadow file using ```tail -n /etc/shadow``` 
 or if you would like to retrieve the latest 3 entries, ```tail -n 3 /etc/shadow```
 . 
-### Unshadhow & John the Ripper
+### Unshadow & John the Ripper
 Before using John the Ripper we need to make sure the hashes are in a format that the tool will be able to use. To do this, we used the files transferred onto our kali from peregin's ```/etc/shadow```
 and ```/etc/passwd```
 and used the following command ```unshadow etcpasswd.txt etcshadow.txt > unshadowed.txt```
@@ -32,3 +33,17 @@ and used the following command ```unshadow etcpasswd.txt etcshadow.txt > unshado
 When using john the ripper, we ran the following command to run the contents of ```unshadowed.txt``` 
 across the list of words within ```rockyou.txt``` 
 using ```john --wordlist=/usr/share/wordlists/rockyou.txt unshadowed.txt```
+
+### Hashcat
+After reverse engineering the shadow file using python we used the following hashcat command to crack the hashes ```hashcat -m 1800 -a 0 -o cracked.txt unshadowed.txt smalllist.txt```
+
+With this command the cracked hashes will appear within the cracked.txt using the unshadowed file created earlier with the ```unshadow```
+command and a wordlist we manually created with potential passwords. 
+> ```-m 1800```
+indicated the method/algorithm that produced the has
+
+>```-a 0```
+represents a dictionary attack
+
+>```-o cracked.txt```
+is the output file for the cracked passwords
