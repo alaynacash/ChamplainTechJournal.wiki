@@ -17,6 +17,8 @@
 * [[Module 7]] - Exploiting Pippin - File Upload Vulnerabilities, WebShells, & Database
 * [[Floating Module]] - Home Pentesting Lab
 * [[Module 8]] - Reverse Shells
+> [[Weevely]]
+
 * [[Module 9]] - SQLi & Exploiting Gloin
 * [[Module 10]] - Permission Errors & Pen Test Reporting
 * [[Module 11]] - The Metasploit Framework & the Final Pentest
