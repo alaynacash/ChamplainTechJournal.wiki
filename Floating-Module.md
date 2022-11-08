@@ -57,3 +57,38 @@ Other Commands used to configure and set interfaces, gateways, and static routes
 
 > ```commit```
 ```save```
+
+Keep in mind that a DNS server is no required in DHCP settings 
+
+## Milestone 4 - VPN connectivity to the target network
+### On Kali
+Installing Wireguard and creating keypair
+> ```sudo apt install wireguard```
+
+> ```cd /etc/wireguard```
+
+> ```umask 077```
+
+> ```wg genkey | tee privatekey | wg pubkey > publickey```
+
+Creating default keypairs on vyos
+> ```generate pki wireguard key-pair```
+
+> ```configure```
+
+> ```set interfaces wireguard wg0 private-key <copy in the privatekey>```
+
+Create a peer for 10.0.99.100 on vyos
+> ```set interfaces wireguard wg0 address "10.0.99.1/24"```
+
+> ```set interfaces wireguard wg0 peer alayna.cash allowed-ips "10.0.99.100/32"```
+
+> ```set interfaces wireguard wg0 peer alayna.cash public-key <copy in the pubkey>```
+
+> ```set interfaces wireguard wg0 port "51820"```
+
+> ```commit```
+```save```
+```exit```
+
+> ```show interfaces wireguard wg0 public-key```
