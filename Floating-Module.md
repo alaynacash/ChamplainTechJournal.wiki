@@ -92,3 +92,8 @@ Create a peer for 10.0.99.100 on vyos
 ```exit```
 
 > ```show interfaces wireguard wg0 public-key```
+
+When configuring /etc/wireguard/wg0.conf keep in mind that the privatekey is from the kali box whereas the public key is the server's public key as provided from the vyos previously in the lab. 
+
+### Reflection
+When completing the last deliverable (ssh into centos from kali) I was continuously getting timing-out errors. While troubleshooting my computer would overpower and crash all of the VMs simultaneously. I believe the issue comes from a mistake when installing the VM tools in the centos base. However, each time I try to fix the error it crashes. I will continue to troubleshoot this issue throughout the following weeks. 
