@@ -1,0 +1,59 @@
+# Assignment F.1
+Building an environment where we are able to investigate malware, vulnerabilities, and practice penetration testing in a controlled lab environment. 
+## Milestone 1 - VMWare and Kali
+* Creating a Kali base VM using a NAT Network & Kali Linked Clone called kali-lab
+## Milestone 2 - vyos
+* Create a Base snapshot of vyos-base and a Linked Clone from the snapshot called vyos-lab
+* Change eth1 to VMNET5 on the lab VM
+
+Within the configure:
+> ```show interfaces```
+
+> ```delete interfaces ethernet eth1 hw-id```
+
+> ```delete interfaces ethernet eth0 hw-id```
+
+Other Commands used to configure and set interfaces, gateways, and static routes:
+> ```configure```
+
+> ```set interfaces ethernet eth0 address '192.168.229.10/24'```
+
+> ```set interfaces ethernet eth0 description 'Nat on VMware Host```
+
+> ```set interfaces ethernet eth1 address '10.0.5.2/24'```
+
+> ```set interfaces ethernet eth1 description 'VMNET5-RANGE```
+
+> ```set protocols static route 0.0.0.0/0 next-hop 192.168.229.2```
+
+> ```set service ssh listen-address '192.168.229.10'```
+
+> ```set system name-server '192.168.229.2'```
+
+> ```set service ssh listen-address 192.168.229.10```
+
+> ```commit```
+```save```
+
+## Milestone 3 - centos target
+* create the base image, clear out UUIDS and all MAC addresses, install the vmware tools on centos-base (need to go back and try again), create a linked clone based off of snapshot, and configure DHCP on vyos. 
+
+### DHCP Configuration (vyos)
+> ```configure```
+
+> ```set service dhcp-server global-parameters "local-address 10.0.5.1;"```
+
+> ```set service dhccp-server shared-network-name DHCPPOOL authoritative```
+
+> ```set service dhccp-server shared-network-name DHCPPOOL subnet 10.0.5.0/24 default-router "10.0.5.2"```
+
+> ```set service dhccp-server shared-network-name DHCPPOOL subnet 10.0.5.0/24 domain-name "range.local"```
+
+> ```set service dhccp-server shared-network-name DHCPPOOL subnet 10.0.5.0/24 lease "86400"```
+
+> ```set service dhccp-server shared-network-name DHCPPOOL subnet 10.0.5.0/24 range POOL1 start "10.0.5.50"```
+
+> ```set service dhccp-server shared-network-name DHCPPOOL subnet 10.0.5.0/24 range POOL1 stop "10.0.5.100"```
+
+> ```commit```
+```save```
