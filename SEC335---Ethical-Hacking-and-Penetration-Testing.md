@@ -20,5 +20,7 @@
 > [[Weevely]]
 
 * [[Module 9]] - SQLi & Exploiting Gloin
+> [[Exploiting Gloin]]
+
 * [[Module 10]] - Permission Errors & Pen Test Reporting
 * [[Module 11]] - The Metasploit Framework & the Final Pentest
