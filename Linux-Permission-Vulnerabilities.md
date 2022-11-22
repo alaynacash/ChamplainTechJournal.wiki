@@ -6,6 +6,7 @@ or calculate by using the ```ls -l *document*```
 * Read permissions == 4
 * Write permissions == 2
 * Execute permissions == 1
+
 You will then add up the value for the user's permissions, group's, and other's separately and place all values side by side (do not add up. For example, if users is 6, groups is 5, and others is 0, the value is 650). 
 
 ## Find
