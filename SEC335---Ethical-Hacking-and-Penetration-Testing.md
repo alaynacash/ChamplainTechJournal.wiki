@@ -23,4 +23,6 @@
 > [[Exploiting Gloin]]
 
 * [[Module 10]] - Permission Errors & Pen Test Reporting
+> [[Linux Permission Vulnerabilities]]
+
 * [[Module 11]] - The Metasploit Framework & the Final Pentest
