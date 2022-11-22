@@ -2,7 +2,7 @@
 To discover the SUID for a document you can use ```stat *document*```
 and locate the numerical number beside ```Access:```
 or calculate by using the ```ls -l *document*```
-. Linked [here](https://www.redhat.com/sysadmin/suid-sgid-sticky-bit#:~:text=Commonly%20noted%20as%20SUID%2C%20the,use%20an%20uppercase%20S%20here.)is a helpful document for such calculations.
+. Linked [here](https://www.redhat.com/sysadmin/suid-sgid-sticky-bit#:~:text=Commonly%20noted%20as%20SUID%2C%20the,use%20an%20uppercase%20S%20here.) is a helpful document for such calculations.
 * Read permissions == 4
 * Write permissions == 2
 * Execute permissions == 1
