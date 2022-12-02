@@ -35,7 +35,9 @@ Privacy Rule
 > The privacy, security, and breach notification rules serve to protect the privacy and security of personal health information
 
 > Privacy Rule - Sets national standards for the use and disclosure of protected information
+
 > Security Rule - Specifies safeguards that covered entities and their business associates must use to protect confidential information
+
 > Breach Notification Rule - requires covered entities to notify affected individuals, and in some cases the media, of any security breaches
 
 **Enforcement mechanisms and the penalties for non-compliance**
