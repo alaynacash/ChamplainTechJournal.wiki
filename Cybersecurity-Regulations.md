@@ -204,15 +204,59 @@ The most important compliance criteria are as follows
 > Section 906: Corporate Responsibility for Financial Reports
 
 **Enforcement mechanisms and the penalties for non-compliance**
+> Enforced by the FTC and other federal regulatory agencies
+
+> Responsibility for enforcement falls under the state for insurance companies
+
+> FTC has jurisdiction over financial institutions or other persons not regulated by other federal agencies
+
+> The FTC enforces violations of the Privacy rule
+
+> The FTC can also examine privacy policies for deceptive and unfair practices
 
 **How hard/easy it is for organizations to comply & most challenging controls**
+
+GLBA
+> Since it is a data protection law, many of the required organizations already have controls in place
+
+> Financial institutions require trust to effectively operate and the GLBA controls are all sensible in that regard
+
+> The Control Rule would be the most difficult to implement as thorough cybersecurity can take time to implement
+
+SOX
+> May require audits and restructuring of an organization, particularly those with a poor record
+
+> Section 409 would be the most difficult to implement. Companies may be nervous to share results that may poorly influence their market position. 
 
 **Benefits/value of the regulation**
 
 GLBA
 > Companies have a saved reputation and customers are given a full explanation as to what is being shared and permission before its shared
 
+> Protects consumer/customer records
+
+> Helps strengthen consumer reliability and trust
+
+> Protects banks and customers from unauthorized sharing or loss of private data
+
+SOX
+> Crucial information can't be withheld from shareholders
+
+> Provides transparency in financial reporting
+
 **The potential drawbacks/challenges/weaknesses of the regulation**
+
+GLBA
+> Many critics say the law has "no teeth" when it come to privacy and security
+
+> No national standard governing consumer privacy requirements
+
+SOX
+> Additional Audits and audit costs
+
+> More regulations
+
+> Strong penalties
 
 ## General Data Protection Regulation
 
