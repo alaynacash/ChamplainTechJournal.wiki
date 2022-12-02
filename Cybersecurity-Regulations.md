@@ -48,6 +48,7 @@ Privacy Rule
 > Jail time
 
 **How hard/easy it is for organizations to comply & most challenging controls**
+
 Privacy Rule
 > Allows patients to ask and access their information whenever they want. Describes transferring data digitally
 
