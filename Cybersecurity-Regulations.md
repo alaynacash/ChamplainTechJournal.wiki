@@ -146,17 +146,71 @@ To be PCI compliant:
 
 **History and Background** (When, why, background, intentions, who put it in place)
 
+GLBA
+> Signed into law by President Bill Clinton in November 1999
+
+> The banking industry had been seeking the repeal of the Banking Act of 1933 (AKA the Glass-Steagall Act) since before the 80s and the GLBA finally repealed the provisions of this act which prohibited one institution from acting as or controlling both an investment bank and a commercial bank. 
+
+> Now protects the financial information of consumers by financial institutions
+
+SOX
+> Signed into law by President George W. Bush in July 2002
+
+> The law was enacted as a reaction to a number of major corporate and accounting scandals such as Enron and WorldCom which were brought to attention because regulators were using off-the-book accounting practices. 
+
+> The act added penalties for fraudulent financial activity to be much more severe than they had been in the past.
+
+> Meant to protect investors from fraudulent financial reporting by corporations
+
 **General description of the regulation**
+
+GLBA
+> Requires organizations that offer services such as loans and other money lending services to explain how they fully protect and share the more private information of its customers/users
+
+> Customers are given the opportunity to opt-out incase the service shares any sort of personal data
+
+SOX
+> The focus is to protect any investors from any similar incidents from 2002 where there were many found financial fraudulence by corporations. 
+
+> Some implications include a large amount of protection as well as increasing the penalties for cases in order to discourage this activity
 
 **Who must comply**
 
+GLBA
+> financial institutions 
+
+SOX
+> Any publicly traded companies that deal with investors 
+
 **Notes on specific controls/requirements of the regulation**
+
+GLBA
+> Privacy Rule - which data is gathered and how it will be used and shared, who has access to it, and the policies in place to safeguard it. How organizations may gather and disclose personal financial information
+
+> Safeguard Rule - procedures for ensuring information security. The Federal Trade Commission issued and continues to enforce this rule. Businesses are advised to create admin, physical, and technical precautions against cyber attacks, email spoofing, phishing, etc. An organization must designate at least one person to be responsible for all aspects of the information security plan
+
+> Pretexting Rule - prevents employees from gathering consumer information under false pretenses such as social engineering. 
+
+SOX
+The most important compliance criteria are as follows 
+> Section 302: Corporate Responsibility for Financial Reports
+
+> Section 404: Management Assessment of Internal Controls
+
+> Section 409: Real-Time Issuer Disclosures
+
+> Section 802: Criminal Penalties for Altering Documents
+
+> Section 906: Corporate Responsibility for Financial Reports
 
 **Enforcement mechanisms and the penalties for non-compliance**
 
 **How hard/easy it is for organizations to comply & most challenging controls**
 
 **Benefits/value of the regulation**
+
+GLBA
+> Companies have a saved reputation and customers are given a full explanation as to what is being shared and permission before its shared
 
 **The potential drawbacks/challenges/weaknesses of the regulation**
 
