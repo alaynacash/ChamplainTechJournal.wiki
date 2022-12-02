@@ -258,23 +258,49 @@ SOX
 
 > Strong penalties
 
-## General Data Protection Regulation
+## GDPR
+> General Data Protection Regulation
+
+***
+
 
 **History and Background** (When, why, background, intentions, who put it in place)
+> 2016 the EU adopted the GDPR. Then spread to more countries in May 2018 
+
+> Intended to build upon other data protection laws within the EU to ensure the protection and privacy of data for all individuals within the EU
 
 **General description of the regulation**
+> A set of regulations for sensitive data within the EU. Rights such as the right to delete data upon request, see or change own data, know if data has been leaked, object to specific types of data processing, and the right to request your own data
 
 **Who must comply**
+> Any organization that processes the personal data of someone within the EU. Even if this organization is not connected to the EU itself, as long as it processes the personal data of people in the EU, it must comply
+
+> Exception: personal/household activities, organizations with less than 250 employees are exempt from most (not all) requirements of GDPR
 
 **Notes on specific controls/requirements of the regulation**
+> Objectives: protecting people when processing personal data and rules relating to the free movement of personal data. Protect fundamental rights and freedom of people in their right to protection of personal data. Free movement of personal data within the EU shall neither be restricted nor prohibited for reasons connected with the protection of a person's processing of personal data. 
+
+> Article 5 Section C states that "personal data shall be: adequate, relevant, and limited to what is necessary for relation to the purposes for which they are processed". 
 
 **Enforcement mechanisms and the penalties for non-compliance**
+> This is an extremely important regulation that causes serious penalties if undermined. Fines up to 10 million euros can be enforced or up to 2% of its entire global turnover of the preceding year (whichever is higher)
 
 **How hard/easy it is for organizations to comply & most challenging controls**
+> Larger organizations have more difficulty complying because of how many standards there are to meet in order to be compliant. 
+
+> Smaller companies without infrastructure can get by easier by not needing to store as much information as a larger company. 
+
+> Due to how wide the scope of GDPR is, it can be quite difficult for businesses to determine if they're required to comply 
 
 **Benefits/value of the regulation**
+> Helps protect citizens of the EU and their data
+
+> Holds businesses accountable for handling personal data
+
+> Improves data security for people outside the EU since it is applied on a broad scope
 
 **The potential drawbacks/challenges/weaknesses of the regulation**
+> The laws are very strict and do not allow for much flexibility. This can thus hurt the organizations who fail to be compliant and drive out their economy. 
 
 
 
