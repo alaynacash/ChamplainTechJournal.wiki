@@ -85,20 +85,57 @@ Breach Notification Rule
 
 
 **History and Background** (When, why, background, intentions, who put it in place)
+> December 15th, 2004 by American Express, Discovery Financial Services, JCB International, Mastercard, and Visa
+
+> Intentions were to provide an additional level of security 
+
+> PCI-DSS is not required by national law but some states have made compliance mandatory
+
+> Was created to increase controls around cardholder data to reduce credit card fraud
 
 **General description of the regulation**
+> An information security standard for organizations that handle branded credit cards from the major card schemes
+
+> Mandated by the card brands but administered by the Payment Card Industry Security Standards Council
 
 **Who must comply**
+> All businesses that handle sales such as businesses, sales of any kind, POS sites, any machine that processes credits from companies such as AMEX, VISA, Mastercard, etc
 
 **Notes on specific controls/requirements of the regulation**
+To be PCI compliant:
+> Must protect all information related to card data
+
+> You are responsible to repay banks for fraudulent charges related to breaches
+
+> Protect against all forms of attacks on these systems
+
+> Pay for forensic investigations if a breach occurs
+
+> ...and more depending on the number of transactions and the level of breaching
 
 **Enforcement mechanisms and the penalties for non-compliance**
+> While it is not a law it is commonly written in a contract between the vendor and card company. Some states may require certain portions of PCI DSS
+
+> Penalties can be $5k to $100k per month of non-compliance & Forensic investigations
 
 **How hard/easy it is for organizations to comply & most challenging controls**
+> PCI is moderately hard to implement because it requires tracking and monitoring all access to network resources and cardholder data as well as regularly testing security systems and processes. 
 
 **Benefits/value of the regulation**
+> It lowers the risk of breaches and attacks
+
+> Good guideline for smaller companies or companies just starting out
+
+> Boosts confidence in card companies that use it
 
 **The potential drawbacks/challenges/weaknesses of the regulation**
+> Complicated to implement
+
+> Documentation is very niche and technical. Requires professionals in the field to implement
+
+> To be compliant you must meet all requirements making the certification difficult to obtain
+
+> Compliance is required of a business deal with card information. If not certified, you will be fined until compliant. 
 
 ## GLBA & SOC
 **Gramm-Leach-Bliley & Sarbanes Oxley**
